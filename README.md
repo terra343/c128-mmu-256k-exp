@@ -88,11 +88,11 @@ Now we need to tie into `/RAMCAS0` and `/RAMCAS1` signals that go out of U9. The
 <img src="media/c128dcr/2.raised-resistors.jpg" alt="R29/R30" width=600> <img src="media/c128dcr/3.raised-resistors.jpg" alt="R29/R30" width=600>
 
 - `/RAMCAS` input - from U9 chip side goes to PCB J1: bank0 (related to R29) to round pad, bank1 (related to R30) to square pad
-- `/RAMCAS` output - from U9 board side goes to PCB J2: bank0 (related to R29, 8 pin 16) to round pad, bank1 (related to R30, 9 pin 16) to square pad
+- `/RAMCAS` output - from U9 board side goes to PCB J2: bank0 (related to R29, U38 pin 16) to round pad, bank1 (related to R30, U39 pin 16) to square pad
 
 You can see how yellow wires - connected to R29/R30 leg - go to J1 while red wires - connected to pads near the edge of the board - go to J2.
 
-Another way to put it: J1 connects to U9 pins, J2 connects to RAM (8-41) pin 16
+Another way to put it: J1 connects to U9 pins, J2 connects to RAM (U38-41) pin 16
 
 <img src="media/c128dcr/4.banks-01-installed.jpg" alt="J1 and J2 connected" width=640>
 
